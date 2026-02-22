@@ -1,0 +1,17 @@
+﻿<Project Sdk="Dalamud.NET.Sdk/14.0.2">
+
+    <PropertyGroup>
+        <RootNamespace>DynamicBridge_ProviderTest</RootNamespace>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+    <PropertyGroup>
+        <Name>DynamicBridge-ProviderTest</Name>
+        <Author>Orion</Author>
+        <Description>Test</Description>
+        <Punchline>Test</Punchline>
+    </PropertyGroup>
+    <ItemGroup>
+      <PackageReference Include="JetBrains.Annotations" Version="2025.2.4" />
+    </ItemGroup>
+</Project>
